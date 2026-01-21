@@ -11,7 +11,7 @@ npm i @bradthomasbrown/evm-multi-context
 ```
 
 ## Usage
-```js
+```typescript
 import type { Context as _589bc4_ } from "@bradthomasbrown/evm-single-context/types";
 import { createContext, getStateValue } from "@bradthomasbrown/evm-single-context/lib";
 import { SingleContextMachine, traceObjects } from "@bradthomasbrown/evm-single-context";
